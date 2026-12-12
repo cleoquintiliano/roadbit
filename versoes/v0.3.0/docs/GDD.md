@@ -155,7 +155,7 @@ A trilha completa, com a justificativa de cada marco e as referências, está em
 | Bônus | O Cofre | Criptografia: cifra de César | EF09CO05 |
 | Bônus | A Árvore | IA: árvore de decisão | extensão |
 
-Os códigos da BNCC devem ser conferidos no anexo oficial antes da publicação do artigo.
+Os códigos foram conferidos em 12/12/2026 no texto da BNCC Computação (anexo ao Parecer CNE/CEB nº 2/2022). Observações sobre os marcos 6, 7 e 8 estão na seção 5 da [trilha de aprendizagem](trilha-de-aprendizagem.md).
 
 **Composição de cada marco (12 missões):** 2 guiadas, 4 de rastrear, 2 de prever, 2 de depurar, 1 de explicar e 1 desafio final.
 

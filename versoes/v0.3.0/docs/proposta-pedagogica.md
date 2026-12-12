@@ -89,7 +89,7 @@ O objetivo é desenvolver a **leitura e a compreensão de código**, que vêm an
 | EF06CO02 | Elaborar algoritmos com instruções sequenciais, de repetição e de seleção | Marcos 1 a 4, 7 e 8 |
 | EF07CO02 | Analisar programas para detectar e remover erros | Modo Depurar, em todos os marcos |
 | EF06CO01, EF06CO05 | Tipos de dados, entradas e saídas | Marco 5 |
-| EF06CO03 | Operações e expressões | Marco 6 |
+| EF06CO03 | Descrever com precisão a solução de um problema e construir o programa que a implementa | Marco 6 |
 | EF06CO04, EF07CO05 | Decomposição e reúso | Marco 9 |
 | EF06CO06 | Algoritmo genérico com parâmetros | Marco 10 |
 | EF07CO01, EF08CO02 | Registros, vetores e listas | Marco 11 |
@@ -98,7 +98,7 @@ O objetivo é desenvolver a **leitura e a compreensão de código**, que vêm an
 | EF07CO04 | Grafos | Bônus As Pontes |
 | EF09CO05 | Criptografia | Bônus O Cofre |
 
-O texto de EF06CO02 e de EF07CO02 foi conferido em fonte secundária; os demais códigos devem ser conferidos no anexo oficial do Parecer CNE/CEB nº 2/2022. Aprendizado de máquina não tem habilidade específica no eixo Pensamento Computacional dos anos finais; o marco bônus A Árvore é uma extensão.
+Todos os códigos foram conferidos em 12/12/2026 no texto da BNCC Computação (anexo ao Parecer CNE/CEB nº 2/2022). Operadores, contador e acumulador não têm habilidade específica; EF06CO03 é a aproximação mais próxima. Inteligência Artificial só aparece no Ensino Médio (EM13CO10); o marco bônus A Árvore é uma extensão.
 
 **Motivação.** O jogo busca apoiar três necessidades descritas pela Teoria da Autodeterminação (RYAN; DECI, 2000): **competência** (desafio graduado e sensação de acertar), **autonomia** (escolher a missão, decidir quando usar uma dica, rejogar) e **pertencimento** (trabalho em dupla e uma história em que o estudante ajuda alguém).
 

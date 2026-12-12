@@ -1,19 +1,30 @@
-# RoadBit: trilha de aprendizagem da versão 0.2
+# RoadBit: trilha de aprendizagem (versão atual 0.3.0)
 
 **Autor:** Cléo Quintiliano Fernandes de Brito
 **Programa:** Mestrado Profissional em Ensino de Computação (ProfComp/UENP)
-**Data:** 17 de novembro de 2026
+**Data:** 17 de novembro de 2026 (atualizado em 12 de dezembro de 2026)
 
-Este documento descreve e justifica a trilha de aprendizagem do RoadBit a partir da versão 0.2: quais objetos de aprendizagem o jogo trabalha, em que ordem, com que tipo de missão e com que apoio da literatura de Ensino de Computação. Termos técnicos são definidos na primeira vez em que aparecem.
+Este documento descreve e justifica a trilha de aprendizagem do RoadBit, introduzida na versão 0.2 e mantida na versão atual, 0.3.0: quais objetos de aprendizagem o jogo trabalha, em que ordem, com que tipo de missão e com que apoio da literatura de Ensino de Computação. Termos técnicos são definidos na primeira vez em que aparecem.
 
 ## 1. Visão geral
 
-O RoadBit é um jogo de **leitura de código**: o estudante faz o papel do computador e executa, prevê, explica e conserta programas escritos em pseudocódigo em português. A trilha da v0.2 tem **16 marcos**, cada um ligado a um objeto de aprendizagem, organizados num **mapa único** da cidade:
+O RoadBit é um jogo de **leitura de código**: o estudante faz o papel do computador e executa, prevê, explica e conserta programas escritos em pseudocódigo em português. A trilha tem **16 marcos**, cada um ligado a um objeto de aprendizagem, organizados num **mapa único** da cidade:
 
 - **12 marcos principais**, em percurso contínuo, que cobrem a lógica de programação prevista no eixo Pensamento Computacional da BNCC Computação para os anos finais do Ensino Fundamental;
 - **4 marcos bônus** (recursão, grafos, criptografia e inteligência artificial), que aprofundam ou ampliam a trilha.
 
 Cada marco tem **12 missões**, num total de **192 missões**. Antes da primeira missão, o estudante vê um **cartão de conceito**: o que vai aprender, em linguagem simples, com um exemplo de código e a habilidade da BNCC correspondente. O cartão pode ser reaberto a qualquer momento pelo botão Conceito.
+
+### 1.1 Histórico de versões
+
+| Versão | Data | O que trouxe |
+|---|---|---|
+| v0.1 ("O Mensageiro") | 06/11/2026 | Demonstração com 4 bairros, 19 missões e os modos Rastrear, Prever e Depurar. |
+| v0.2 | 17/11/2026 | Trilha completa: 16 marcos num mapa único, 192 missões, modo Explicar, cartões de conceito e visualização da execução. |
+| v0.2.1 | 24/11/2026 | Correções de jogabilidade a partir de um teste de qualidade e duas dicas por missão. |
+| v0.3.0 (atual) | 24/11/2026 | Tour guiado no jogo e coleção do professor: guia do professor, planos de aula (percursos de 15 e de 8 aulas), pré e pós-teste nas formas A e B com gabarito, fichas de saída por marco e planilha do ganho, e vídeo de demonstração. |
+
+O histórico detalhado está no [CHANGELOG](https://github.com/cleoquintiliano/roadbit/blob/main/CHANGELOG.md).
 
 ## 2. Princípios de desenho e sua fundamentação
 
@@ -37,7 +48,7 @@ A meta-análise de Hundhausen, Douglas e Stasko (2002) indica que a eficácia de
 
 ### 2.4 Carga cognitiva e sinalização
 
-Mayer e Moreno (2003) descrevem formas de reduzir a carga cognitiva em materiais multimídia, entre elas **sinalizar** o que é essencial e **segmentar** a informação em partes. As orientações do orientador implementadas na v0.2 seguem essa linha:
+Mayer e Moreno (2003) descrevem formas de reduzir a carga cognitiva em materiais multimídia, entre elas **sinalizar** o que é essencial e **segmentar** a informação em partes. As orientações do orientador implementadas na v0.2, e mantidas na versão atual, seguem essa linha:
 
 | Recurso | Sinalização ou segmentação |
 |---|---|
@@ -50,7 +61,7 @@ Mayer e Moreno (2003) descrevem formas de reduzir a carga cognitiva em materiais
 
 ### 2.5 Retorno ao estudante
 
-Hattie e Timperley (2007) mostram que o retorno é mais útil quando diz onde o estudante está, para onde vai e qual o próximo passo. O erro no RoadBit é tratado em camadas: primeiro um "fantasma" mostra para onde o estudante tentou ir, depois uma pista sobre a linha e o contexto (por exemplo, "você está na volta 2 de 4 do laço"), e só então o botão certo é indicado. O estudante continua do ponto onde estava.
+Hattie e Timperley (2007) mostram que o retorno é mais útil quando diz onde o estudante está, para onde vai e qual o próximo passo. O erro no RoadBit é tratado em camadas: primeiro um "fantasma" mostra para onde o estudante tentou ir, depois uma pista sobre a linha e o contexto (por exemplo, "você está na volta 2 de 4 do laço"), e só então o botão certo é indicado. O estudante continua do ponto onde estava. Desde a v0.2.1, cada missão também oferece duas dicas.
 
 ### 2.6 Jogo e motivação
 
@@ -58,7 +69,7 @@ A aprendizagem baseada em jogos combina fundamentos cognitivos, motivacionais, a
 
 ## 3. Os 16 marcos
 
-Os códigos da BNCC Computação (BRASIL, 2022) indicam a habilidade principal de cada marco.
+Os códigos da BNCC Computação (BRASIL, 2022) indicam a habilidade principal de cada marco. Todos foram conferidos no texto da BNCC Computação (ver seção 5).
 
 | Marco | Lugar no mapa | Objeto de aprendizagem | BNCC | Por que nesta posição |
 |---|---|---|---|---|
@@ -100,13 +111,13 @@ A **depuração** (EF07CO02) é transversal: todos os marcos têm duas missões 
 
 A trilha cobre as habilidades de lógica de programação do eixo Pensamento Computacional dos anos finais. Pontos a observar:
 
-- **Conferência dos códigos:** os códigos de habilidade foram associados a partir do documento de Normas sobre Computação na Educação Básica (BRASIL, 2022). Antes da publicação do artigo, cada código deve ser conferido no anexo oficial.
+- **Códigos conferidos:** todos os códigos desta trilha foram conferidos em 12/12/2026 no texto da BNCC Computação (anexo ao Parecer CNE/CEB nº 2/2022, homologado pela Resolução CNE/CEB nº 1/2022). Duas observações: (a) operadores, contador e acumulador (marco 6) não têm habilidade específica; EF06CO03 é a aproximação mais próxima, por tratar da construção do programa que implementa a solução descrita; (b) os operadores lógicos e, ou e não (marco 7) e os laços aninhados (marco 8) aparecem como habilidades próprias nos anos iniciais (EF05CO03 e EF04CO03) e, nos anos finais, são retomados dentro de EF06CO02.
 - **9º ano parcial:** autômatos e linguagens formais (EF09CO03) não são tratados nesta versão.
-- **Inteligência Artificial:** não há habilidade específica de aprendizado de máquina no Pensamento Computacional dos anos finais. O marco bônus de árvore de decisão é uma extensão proposta, que pode ser discutida no artigo como contribuição frente a essa lacuna.
+- **Inteligência Artificial:** não há habilidade de IA nos anos finais; a BNCC Computação trata IA apenas no Ensino Médio (EM13CO10). O marco bônus de árvore de decisão é uma extensão proposta, que pode ser discutida no artigo como contribuição frente a essa lacuna.
 
 ## 6. Posição em relação ao campo
 
-O relatório de novidade compara o RoadBit com ferramentas de visualização de programas (como o Online Python Tutor e o UUhistle), jogos de programação por blocos e de depuração (como o Light-Bot e o Gidget) e sequências didáticas de leitura de código (como o PRIMM). A v0.2 acrescenta a essa comparação três características pouco frequentes em conjunto no mesmo produto para os anos finais: uma trilha completa da BNCC organizada por trajetórias de aprendizagem, quatro modos de leitura (rastrear, prever, depurar, explicar) em todos os marcos e a visualização da execução com controle do estudante.
+O relatório de novidade compara o RoadBit com ferramentas de visualização de programas (como o Online Python Tutor e o UUhistle), jogos de programação por blocos e de depuração (como o Light-Bot e o Gidget) e sequências didáticas de leitura de código (como o PRIMM). Desde a v0.2, a trilha acrescenta a essa comparação três características pouco frequentes em conjunto no mesmo produto para os anos finais: uma trilha completa da BNCC organizada por trajetórias de aprendizagem, quatro modos de leitura (rastrear, prever, depurar, explicar) em todos os marcos e a visualização da execução com controle do estudante. A v0.3.0 soma a isso a coleção do professor, publicada como recurso educacional aberto.
 
 ## Referências
 

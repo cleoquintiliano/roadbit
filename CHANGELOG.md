@@ -2,6 +2,15 @@
 
 Todas as mudanças relevantes do RoadBit ficam registradas aqui. O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e as versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-BR/). Cada versão publicada continua disponível em `versoes/vX.Y/` ou `versoes/vX.Y.Z/` no GitHub Pages.
 
+## [Não publicado]
+
+### Alterado
+- Trilha de aprendizagem: deixa de se apresentar como "versão 0.2", descreve a trilha como introduzida na v0.2 e mantida na v0.3.0 e ganha um histórico de versões. Vale para `docs/` e para os documentos publicados em `versoes/v0.3.0/docs/`.
+- Códigos da BNCC Computação conferidos no texto da BNCC (anexo ao Parecer CNE/CEB nº 2/2022) na trilha, no GDD e na proposta pedagógica. A ressalva "devem ser conferidos no anexo oficial" foi substituída pelo registro da conferência, com observações sobre os marcos 6, 7 e 8 e sobre a IA, que a BNCC Computação só trata no Ensino Médio (EM13CO10).
+
+### Corrigido
+- Proposta pedagógica: o resumo de EF06CO03 dizia "Operações e expressões"; agora segue o texto da habilidade (descrever a solução e construir o programa que a implementa). PDF gerado de novo.
+
 ## [0.3.0] - 2026-11-24
 
 A coleção para professores prometida para a MEC RED e o tour guiado no jogo. Disponível em `versoes/v0.3.0/`.
